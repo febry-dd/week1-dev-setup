@@ -1,24 +1,24 @@
 
-# Program konversi mata uang IDR ke KRW
-# Versi 2: Menambahkan validasi input
+# IDR to KRW Currency Converter
+# Version 2: Added input validation
 
 try:
-    # Meminta input dari pengguna
-    amount_idr = float(input("Masukkan jumlah uang dalam IDR: "))
+    # Get input from the user
+    amount_idr = float(input("Enter amount in IDR: "))
     exchange_rate = float(
-        input("Masukkan kurs (1 IDR = ? KRW): ")
+        input("Enter exchange rate (1 IDR = ? KRW): ")
     )
 
-    # Validasi input
+    # Validate input
     if amount_idr < 0 or exchange_rate < 0:
-        print("Error: Jumlah uang dan kurs tidak boleh negatif.")
+        print("Error: Amount and exchange rate cannot be negative.")
 
     else:
-        # Menghitung konversi mata uang
+        # Calculate currency conversion
         amount_krw = amount_idr * exchange_rate
 
-        # Menampilkan hasil
+        # Display the conversion result
         print(f"IDR {amount_idr:,.2f} = KRW {amount_krw:,.2f}")
 
 except ValueError:
-    print("Error: Masukkan angka yang valid.")
+    print("Error: Please enter valid numeric values.")
